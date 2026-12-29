@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace Adv_C__1.ClassesofGenerics.Classes
+namespace Adv_C__1.Classes
 {
     public static class Utils
     {

@@ -1,5 +1,4 @@
 ﻿using Adv_C__1.Classes;
-using Adv_C__1.ClassesofGenerics.Classes;
 using System.ComponentModel;
 
 namespace Adv_C__1
@@ -54,6 +53,12 @@ namespace Adv_C__1
             Utils.Swap(ref x, ref y);
             Console.WriteLine($"X = {x} , Y = {y}");
             Console.WriteLine();
+            #endregion
+            #region Question 5
+            //Q5: Write a generic method FindMax<T> that finds maximum value
+            Console.WriteLine("Question 5");
+            Console.WriteLine(MathHelper.FindMax(10, 20));                    
+            Console.WriteLine(MathHelper.FindMax("apple", "banana"));
             #endregion
 
         }
