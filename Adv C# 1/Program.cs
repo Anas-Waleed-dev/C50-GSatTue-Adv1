@@ -1,4 +1,7 @@
-﻿namespace Adv_C__1
+﻿using Adv_C__1.Classes;
+using System.ComponentModel;
+
+namespace Adv_C__1
 {
     internal class Program
     {
@@ -15,6 +18,29 @@
              * 3-Better performance : No boxing and unboxing for value type.
              * 4- cleaner code: Avoids code duplication.
              */
+            #endregion
+            #region Question 2
+            //Q2: Write a generic class Container<T> with Add and Get methods.
+            var intContainer = new Container<int>();
+            intContainer.Add(10);
+            intContainer.Add(22);
+            intContainer.Add(3);
+            Console.WriteLine("IntContainer : " + intContainer.Get(1));
+
+            var strContainer = new Container<string>();
+            strContainer.Add("Ahmed");
+            strContainer.Add("Ali");
+            Console.WriteLine( "String Container : "+ strContainer.Get(0));
+            Console.WriteLine();
+            #endregion
+            #region Question 3
+            //Q3:What are multiple type parameters? Write Pair<TKey, TValue >.
+            Console.WriteLine("Question 2");
+            var pair1 = new Pair<int, string>(1, "mohamed");
+            var pair2 = new Pair<double, string>(1.5, "Ali");
+            Console.WriteLine(pair1);
+            Console.WriteLine(pair2);
+            Console.WriteLine();
             #endregion
 
         }
