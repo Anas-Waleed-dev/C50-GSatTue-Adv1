@@ -59,6 +59,15 @@ namespace Adv_C__1
             Console.WriteLine("Question 5");
             Console.WriteLine(MathHelper.FindMax(10, 20));                    
             Console.WriteLine(MathHelper.FindMax("apple", "banana"));
+            Console.WriteLine();
+            #endregion
+            #region Question 6
+            //Q6: What is a generic interface? Write IRepository<T>.  
+            /*
+             * generic interface defines a type-independent contract with type parameters.
+             */
+            Console.WriteLine("Question 6");
+
             #endregion
 
         }
