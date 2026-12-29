@@ -1,4 +1,5 @@
 ﻿using Adv_C__1.Classes;
+using Adv_C__1.ClassesofGenerics.Classes;
 using System.ComponentModel;
 
 namespace Adv_C__1
@@ -35,11 +36,23 @@ namespace Adv_C__1
             #endregion
             #region Question 3
             //Q3:What are multiple type parameters? Write Pair<TKey, TValue >.
-            Console.WriteLine("Question 2");
+            Console.WriteLine("Question 3");
             var pair1 = new Pair<int, string>(1, "mohamed");
             var pair2 = new Pair<double, string>(1.5, "Ali");
             Console.WriteLine(pair1);
             Console.WriteLine(pair2);
+            Console.WriteLine();
+            #endregion
+            #region Question 4
+            //Q4: What is a generic method? Write Swap<T> method. 
+            /*
+             * Generic Method : s a method declared with its own type parameters right after the method name .
+             * 
+             */
+            Console.WriteLine("Question 4");
+            int x= 5, y= 6;
+            Utils.Swap(ref x, ref y);
+            Console.WriteLine($"X = {x} , Y = {y}");
             Console.WriteLine();
             #endregion
 
