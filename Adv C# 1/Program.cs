@@ -188,6 +188,15 @@ namespace Adv_C__1
             //Each closed generic type gets its own independent copy of static fields and properties.
             //A static constructor runs once per closed generic type, not once across all type arguments.
             #endregion
+            #region Question 19
+            //Q19: How can you inherit from a generic class? 
+            /*
+             * 1-closed Generic Inheritance: Specify a concrete type argument in the derived class.
+             * 2-Open Generic Inheritance: Keep the derived class generic and forward the type parameters.
+             * 
+             */
+            #endregion
+
         }
     }
 }
