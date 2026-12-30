@@ -1,4 +1,5 @@
 ﻿using Adv_C__1.Classes;
+using Adv_C__1.ClassesofGenerics;
 using Adv_C__1.Constraints;
 using System.ComponentModel;
 
@@ -137,6 +138,15 @@ namespace Adv_C__1
 
             //Since the compiler doesn't know whether a type parameter T is a reference type or a value type eturns the default value for that type.
 
+            #endregion
+            #region Question 14
+            //Q14: Write a SafeList<T> that returns default when the index is invalid.
+            Console.WriteLine("Question 14");
+            var nums = new SafeList<int>();
+            nums.Add(10);
+            Console.WriteLine(nums.Get(0));   
+            Console.WriteLine(nums.Get(99));
+            Console.WriteLine();
             #endregion
         }
     }
