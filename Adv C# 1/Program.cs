@@ -159,6 +159,19 @@ namespace Adv_C__1
              *          cannot be used in positions.
              */
             #endregion
+            #region Question 16
+            //Q16: What is contravariance? Explain the 'in' keyword. 
+
+            /*
+             * Contravariance allows you to assign a generic type with a less derived base type argument to a variable of the same generic type with a more derived type argument
+             * reversing the inheritance direction
+             *  USe in : As method parameter type
+             *          As parameter of another method
+             *          cannot be used as return type
+             *          cannot be used in out positions.
+             *  
+             */
+            #endregion
 
         }
     }
