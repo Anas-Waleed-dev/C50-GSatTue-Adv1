@@ -132,7 +132,12 @@ namespace Adv_C__1
             Console.WriteLine();
 
             #endregion
+            #region Question 13
+            //Q13: What does the 'default' keyword do in generics? 
 
+            //Since the compiler doesn't know whether a type parameter T is a reference type or a value type eturns the default value for that type.
+
+            #endregion
         }
     }
 }
