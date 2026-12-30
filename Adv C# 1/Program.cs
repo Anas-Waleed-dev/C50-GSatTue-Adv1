@@ -148,6 +148,18 @@ namespace Adv_C__1
             Console.WriteLine(nums.Get(99));
             Console.WriteLine();
             #endregion
+            #region Question 15
+            //Q15: What is covariance? Explain the 'out' keyword. 
+            /*
+             * Covariance allows you to assign a generic type with a more derived type argument to a variable of 
+             * the same generic type with a less derived (base) type argumentpreserving the inheritance direction.
+             * out use : As return type 
+             *          As property getter return type
+             *          cannot be used as method parameter
+             *          cannot be used in positions.
+             */
+            #endregion
+
         }
     }
 }
