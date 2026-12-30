@@ -122,6 +122,17 @@ namespace Adv_C__1
             service.ShowId(new Order { Id = 234, Total = 400 });
             Console.WriteLine();
             #endregion
+            #region Question 12
+            //Q12: How do you apply multiple constraints? Write an example. 
+
+            // you can combine multible constraints to futher restrict the types . (class, interface , new(),struct)
+            Console.WriteLine("Question 12");
+            var repo = new AuditRepository<AuditedOrder>();
+            repo.CreateAndAudit(55);
+            Console.WriteLine();
+
+            #endregion
+
         }
     }
 }
