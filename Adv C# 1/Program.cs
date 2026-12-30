@@ -172,7 +172,15 @@ namespace Adv_C__1
              *  
              */
             #endregion
-
+            #region Question 17
+            //Q17: What is the difference between covariance and contravariance ?
+            /*
+             * Covariance and contravariance both allow flexible assignment between generic types based on inheritance, unlike ordinary generics without either keyword, which are invariant—meaning they allow T in both input and output positions and require an exact type match
+             * cannot be assigned to,Both covariance and contravariance work only with interfaces and delegates and only with reference types, not value types like int.
+             * covariance uses the out ,where contravariance uses the in keyword.
+             * 
+             */
+            #endregion
         }
     }
 }
