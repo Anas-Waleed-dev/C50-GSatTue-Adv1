@@ -105,6 +105,14 @@ namespace Adv_C__1
             Console.WriteLine(newItem.Id);
             Console.WriteLine();
             #endregion
+            #region Question 10
+            //Q10:  What is the interface constraint? Write an example. 
+            // the interface constraint requires that the type implements the specified interface.
+            Console.WriteLine("Question 10");
+            var printer = new Printer<Document>();
+            printer.PrintItem(new Document { Title = "title 1" });
+            Console.WriteLine();
+            #endregion
         }
     }
 }
