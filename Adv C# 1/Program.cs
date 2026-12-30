@@ -82,6 +82,18 @@ namespace Adv_C__1
             Console.WriteLine("Double Box : "+DoubleBox.Value);
             Console.WriteLine();
             #endregion
+            #region Question 8
+            //Q8: What is the 'class' constraint? Write an example. 
+            /*
+             * the class constraint allows only reference types, value types are notallowed.
+             * 
+             */
+            Console.WriteLine("Question 8");
+            var strHlder = new ReferenceHolder<string>("Route");
+            Console.WriteLine($"String Holder : {strHlder.Item}");
+            Console.WriteLine();
+
+            #endregion
         }
     }
 }
