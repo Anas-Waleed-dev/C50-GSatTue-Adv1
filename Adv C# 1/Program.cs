@@ -1,4 +1,5 @@
 ﻿using Adv_C__1.Classes;
+using Adv_C__1.Constraints;
 using System.ComponentModel;
 
 namespace Adv_C__1
@@ -66,10 +67,21 @@ namespace Adv_C__1
             /*
              * generic interface defines a type-independent contract with type parameters.
              */
-            Console.WriteLine("Question 6");
+            
 
             #endregion
-
+            #region Question 7
+            //Q7: What is the 'struct' constraint? Write an example. 
+            /*
+             * the struct constraint allow only value types and reference types are not allowed.
+             */
+            Console.WriteLine("Question 7");
+            var intBox = new ValueBox<int>(43);
+            var DoubleBox = new ValueBox<double>(12.90);
+            Console.WriteLine("IntBox :  "+intBox.Value);
+            Console.WriteLine("Double Box : "+DoubleBox.Value);
+            Console.WriteLine();
+            #endregion
         }
     }
 }
