@@ -113,6 +113,15 @@ namespace Adv_C__1
             printer.PrintItem(new Document { Title = "title 1" });
             Console.WriteLine();
             #endregion
+            #region Question 11
+            //Q11: What is the base class constraint? Write an example. 
+
+            //The BaseClassName constraint requires T to be either the specified base class itself or a class that inherits from it.
+            Console.WriteLine("Question 11");
+            var service = new EntityService<Order>();
+            service.ShowId(new Order { Id = 234, Total = 400 });
+            Console.WriteLine();
+            #endregion
         }
     }
 }
