@@ -94,6 +94,17 @@ namespace Adv_C__1
             Console.WriteLine();
 
             #endregion
+            #region Question 9
+
+            //Q9: What is the 'new()' constraint? Write an example.
+
+            //the new() constraintrequires that the type has a public parameterless constructor.
+            Console.WriteLine("Question 9");
+            var factory = new Factory<Item>();
+            Item newItem = factory.Create();
+            Console.WriteLine(newItem.Id);
+            Console.WriteLine();
+            #endregion
         }
     }
 }
