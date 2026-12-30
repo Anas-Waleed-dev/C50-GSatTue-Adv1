@@ -181,6 +181,13 @@ namespace Adv_C__1
              * 
              */
             #endregion
+            #region Question 18
+            //Q18: How do static members work in generic types? 
+
+            //In C#, each closed generic type is treated as a completely separate type at runtime.
+            //Each closed generic type gets its own independent copy of static fields and properties.
+            //A static constructor runs once per closed generic type, not once across all type arguments.
+            #endregion
         }
     }
 }
