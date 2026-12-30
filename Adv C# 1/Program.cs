@@ -196,6 +196,11 @@ namespace Adv_C__1
              * 
              */
             #endregion
+            #region Question 20
+            //Q20: Complete Exercise - Create a generic Cache<TKey, 
+            //TValue > with Add, Get, Remove, Contains, and expiration support.
+
+            #endregion
 
         }
     }
